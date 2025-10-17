@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Aarthi Priya</h1>
+  <p>Web Developer | Student</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am a student who loves creating responsive web pages.</p>
+</section>
+
+<section class="projects">
+  <h2>Projects</h2>
+  <div class="container">
+    <div class="card">Portfolio Website</div>
+    <div class="card">Seat Booking App</div>
+    <div class="card">File Allocation Simulator</div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Aarthi Priya</p>
+</footer>
+</body>
+</html>
